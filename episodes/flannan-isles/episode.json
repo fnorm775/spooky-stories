@@ -1,0 +1,141 @@
+{
+ "slug": "flannan-isles",
+ "theme": "teal",
+ "title": "The Lighthouse Keepers Who Vanished (And the Fake Logbook)",
+ "description": "In December 1900, three lighthouse keepers disappeared from the Flannan Isles, off the west coast of Scotland. The strange logbook entries you may have heard about were invented years later. Here is what the original reports recorded.\n\nSources:\nNational Records of Scotland: https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/\nFortean Times (Mike Dash) on the fake logbook\n\nNarrated with a computer-generated voice. Illustrations are drawn, not photographs.\n\n#history #scotland #mystery",
+ "sources": [
+  "https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/",
+  "https://www.pressreader.com/uk/fortean-times/20170401/281500751091724"
+ ],
+ "say": {
+  "flannan": "f l ˈ a n ə n",
+  "isles": "ˈ I ə l z",
+  "donald": "d ˈ ɒ n ə l d",
+  "mcarthur": "m ə k ˈ ɑ ː θ ə",
+  "moore": "m ˈ ɔ ː",
+  "answered": "ˈ ɑ ː n s ə d",
+  "entries": "ˈ ɛ n t ɹ i z"
+ },
+ "hot": [
+  "gone",
+  "vanished",
+  "fake",
+  "poem",
+  "twisted",
+  "ton",
+  "enormous",
+  "coat",
+  "ever",
+  "nobody",
+  "real"
+ ],
+ "cues": [
+  [
+   0,
+   2,
+   "boom"
+  ],
+  [
+   2,
+   0,
+   "horn"
+  ],
+  [
+   2,
+   0,
+   "hiss",
+   2.3
+  ],
+  [
+   4,
+   4,
+   "thud"
+  ],
+  [
+   5,
+   1,
+   "thud"
+  ],
+  [
+   6,
+   1,
+   "thud"
+  ],
+  [
+   6,
+   2,
+   "thud"
+  ],
+  [
+   6,
+   3,
+   "thud"
+  ],
+  [
+   7,
+   0,
+   "swell"
+  ],
+  [
+   8,
+   1,
+   "boom"
+  ],
+  [
+   9,
+   0,
+   "boom"
+  ]
+ ],
+ "scenes": [
+  [
+   "Three men kept this lighthouse.",
+   "The day after Christmas, nineteen hundred, a ship arrived to relieve them.",
+   "All three were gone."
+  ],
+  [
+   "The Flannan Isles.",
+   "Bare rock in the Atlantic, west of Scotland."
+  ],
+  [
+   "The ship blew its horn, and fired a rocket.",
+   "Nobody answered."
+  ],
+  [
+   "A keeper named Joseph Moore went ashore.",
+   "The lamp was cleaned and ready.",
+   "The kitchen was tidy.",
+   "But James Ducat, Thomas Marshall and Donald McArthur had vanished."
+  ],
+  [
+   "You may have heard about the strange last entries in the logbook.",
+   "A keeper crying.",
+   "Men praying.",
+   "God is over all.",
+   "They're fake.",
+   "They trace back to an American pulp magazine, from nineteen twenty-nine."
+  ],
+  [
+   "The overturned chair, and the untouched meal?",
+   "Those come from a poem."
+  ],
+  [
+   "Here is what was real.",
+   "At the landing, iron railings were twisted out of shape.",
+   "A block of stone weighing more than a ton had been moved.",
+   "And a lifebuoy was torn from its ropes, a hundred and ten feet above the sea."
+  ],
+  [
+   "The official report blamed one enormous wave."
+  ],
+  [
+   "But only two sets of outdoor clothes were missing.",
+   "The third man, McArthur, had left his coat behind.",
+   "In December.",
+   "In the Atlantic."
+  ],
+  [
+   "None of them was ever found."
+  ]
+ ]
+}

@@ -1,0 +1,10 @@
+node_modules/
+.voice
+.bundle/
+.stills/
+out/
+episode/
+raw.mp4
+sheet.jpg
+public/*.wav
+public/*.mp3
