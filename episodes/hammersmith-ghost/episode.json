@@ -1,0 +1,155 @@
+{
+ "slug": "hammersmith-ghost",
+ "theme": "violet",
+ "voice": 26,
+ "speed": 1.05,
+ "sea": 0,
+ "title": "The Man Sentenced to Death for Shooting a \"Ghost\" (London, 1804)",
+ "description": "In the winter of 1803, people in Hammersmith kept seeing a figure in white after dark. In January 1804 Francis Smith went out with a gun to find it, and shot a bricklayer in his working clothes. The question it left behind, whether an honest mistake can be a defence, was not settled in English law until the 1980s.\n\nSources:\nLibrary of Congress: https://blogs.loc.gov/law/2015/10/the-case-of-a-ghost-haunted-england-for-over-two-hundred-years/\nThe Newgate Calendar: https://www.exclassics.com/newgate/ng470.htm\nHammersmith & Fulham Council: https://lbhf.gov.uk/news/2018/10/halloween-were-going-hf-ghost-tour\nCrime Magazine (Martin Baggoley): https://crimemagazine.com/hammersmith-ghost-and-strange-death-thomas-millwood\n\nNarrated with a computer-generated voice. Illustrations are drawn, not photographs.\n\n#history #london #ghoststory",
+ "sources": [
+  "https://blogs.loc.gov/law/2015/10/the-case-of-a-ghost-haunted-england-for-over-two-hundred-years/",
+  "https://www.exclassics.com/newgate/ng470.htm",
+  "https://lbhf.gov.uk/news/2018/10/halloween-were-going-hf-ghost-tour",
+  "https://crimemagazine.com/hammersmith-ghost-and-strange-death-thomas-millwood",
+  "https://londonist.com/london/features/hammersmith-ghost-story-murder"
+ ],
+ "say": {
+  "answered": "ˈ ɑ ː n s ə d",
+  "millwood": "m ˈ ɪ l w ʊ d",
+  "pardoned": "p ˈ ɑ ː d ə n d",
+  "sentenced": "s ˈ ɛ n t ə n s t"
+ },
+ "hot": [
+  "ghost",
+  "bricklayer",
+  "white",
+  "greatcoat",
+  "fired",
+  "murder",
+  "guilty",
+  "hang",
+  "pardoned",
+  "shoemaker",
+  "mistake",
+  "never"
+ ],
+ "cues": [
+  [
+   0,
+   0,
+   "swell"
+  ],
+  [
+   0,
+   2,
+   "boom"
+  ],
+  [
+   1,
+   1,
+   "hiss"
+  ],
+  [
+   3,
+   0,
+   "thud"
+  ],
+  [
+   4,
+   1,
+   "hiss"
+  ],
+  [
+   4,
+   3,
+   "boom"
+  ],
+  [
+   5,
+   0,
+   "knock"
+  ],
+  [
+   5,
+   1,
+   "thud"
+  ],
+  [
+   5,
+   3,
+   "boom"
+  ],
+  [
+   6,
+   0,
+   "bell"
+  ],
+  [
+   7,
+   3,
+   "thud"
+  ],
+  [
+   8,
+   0,
+   "swell"
+  ],
+  [
+   9,
+   0,
+   "bell"
+  ]
+ ],
+ "scenes": [
+  [
+   "In eighteen oh four, a man was sentenced to death for shooting a ghost.",
+   "There was one problem.",
+   "The ghost was a bricklayer."
+  ],
+  [
+   "Hammersmith, just west of London.",
+   "That winter, people kept seeing a figure in white, after dark."
+  ],
+  [
+   "Thomas Millwood laid bricks for a living.",
+   "White trousers.",
+   "White apron.",
+   "That was what bricklayers wore."
+  ],
+  [
+   "He had already been mistaken for the ghost.",
+   "His mother-in-law told him to cover up, with a greatcoat.",
+   "He didn't."
+  ],
+  [
+   "On the third of January, Francis Smith went looking for the ghost, with a gun.",
+   "In a dark lane, something white came towards him.",
+   "He called out twice, and said nobody answered.",
+   "So he fired."
+  ],
+  [
+   "The jury said manslaughter.",
+   "The judges refused.",
+   "It was murder, or nothing.",
+   "So the jury said guilty, and Smith was sentenced to hang."
+  ],
+  [
+   "That same evening, the hanging was put off.",
+   "Later he was pardoned, on condition of one year in prison."
+  ],
+  [
+   "And the real ghost?",
+   "A shoemaker named John Graham came forward.",
+   "His apprentices had been frightening his children with ghost stories.",
+   "So he had dressed up, to frighten them back."
+  ],
+  [
+   "Can an honest mistake be a defence?",
+   "English law took about a hundred and eighty years to settle that."
+  ],
+  [
+   "There was never a ghost in Black Lion Lane.",
+   "Just a man in his working clothes."
+  ]
+ ]
+}
