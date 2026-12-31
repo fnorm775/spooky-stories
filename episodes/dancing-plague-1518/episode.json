@@ -1,0 +1,171 @@
+{
+ "slug": "dancing-plague-1518",
+ "theme": "oxblood",
+ "voice": 26,
+ "speed": 1.1,
+ "sea": 0,
+ "title": "The Dancing Plague of 1518: Did Anyone Really Dance to Death?",
+ "description": "In July 1518, dozens of people in Strasbourg began to dance and could not stop. The city really did try to cure them with more dancing. But the famous deaths are not in the city's own records: they appear in chronicles written long afterwards.\n\nSources:\nMusée de l'Œuvre Notre-Dame, Strasbourg (exhibition press kit, 2018): https://histoiresduniversites.wordpress.com/wp-content/uploads/2018/11/fic3a8vre-de-la-danse.pdf\nRue89 Strasbourg, on historian Élisabeth Clementz's work in the archives: https://www.rue89strasbourg.com/strasbourg-epidemie-de-danse-de-1518-143726\nThe Public Domain Review (Ned Pennant-Rea): https://publicdomainreview.org/essay/the-dancing-plague-of-1518/\nNational Geographic: https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania\nDiscover Magazine: https://www.discovermagazine.com/dancing-till-death-the-mystery-behind-dancing-manias-42954\n\nNarrated with a computer-generated voice. Illustrations are drawn, not photographs.\n\n#history #strasbourg #mystery",
+ "sources": [
+  "https://www.rue89strasbourg.com/strasbourg-epidemie-de-danse-de-1518-143726",
+  "https://histoiresduniversites.wordpress.com/wp-content/uploads/2018/11/fic3a8vre-de-la-danse.pdf",
+  "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+  "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
+  "https://www.discovermagazine.com/dancing-till-death-the-mystery-behind-dancing-manias-42954"
+ ],
+ "say": {
+  "banned": "b ˈ a n d",
+  "city's": "s ˈ ɪ t i z",
+  "danced": "d ˈ ɑ ː n s t",
+  "dancer's": "d ˈ ɑ ː n s ə z",
+  "dozens": "d ˈ ʌ z ᵊ n z",
+  "poisoned": "p ˈ Y z ᵊ n d",
+  "troffea": "t ɹ ə f ˈ A ə",
+  "vitus": "v ˈ I t ə s"
+ },
+ "hot": [
+  "dance",
+  "stop",
+  "death",
+  "fifty",
+  "days",
+  "more",
+  "banned",
+  "quiet",
+  "recovered",
+  "none",
+  "afterwards",
+  "invented",
+  "fear",
+  "curse",
+  "real",
+  "later"
+ ],
+ "cues": [
+  [
+   0,
+   0,
+   "swell"
+  ],
+  [
+   0,
+   2,
+   "boom"
+  ],
+  [
+   2,
+   1,
+   "bell"
+  ],
+  [
+   3,
+   0,
+   "knock"
+  ],
+  [
+   3,
+   1,
+   "thud"
+  ],
+  [
+   4,
+   0,
+   "knock"
+  ],
+  [
+   4,
+   2,
+   "boom"
+  ],
+  [
+   4,
+   3,
+   "thud"
+  ],
+  [
+   5,
+   1,
+   "bell"
+  ],
+  [
+   6,
+   1,
+   "thud"
+  ],
+  [
+   6,
+   2,
+   "hiss"
+  ],
+  [
+   7,
+   2,
+   "thud"
+  ],
+  [
+   8,
+   1,
+   "hiss"
+  ],
+  [
+   8,
+   3,
+   "swell"
+  ],
+  [
+   9,
+   2,
+   "boom"
+  ]
+ ],
+ "scenes": [
+  [
+   "In fifteen eighteen, people in Strasbourg began to dance, and could not stop.",
+   "You may have heard that they danced themselves to death.",
+   "The city's own records don't say that."
+  ],
+  [
+   "Strasbourg, on the river Rhine."
+  ],
+  [
+   "In the middle of July, a woman began to dance in the street.",
+   "She kept going for days."
+  ],
+  [
+   "Soon there were dozens.",
+   "One city record says about fifty, dancing day and night."
+  ],
+  [
+   "The city tried a strange cure. More dancing.",
+   "It used guild halls, and hired people to dance with them.",
+   "In August it changed its mind, and banned public dancing.",
+   "Even the drums went quiet."
+  ],
+  [
+   "The sick were taken by cart to a shrine of Saint Vitus.",
+   "The city clerk wrote that most of them recovered."
+  ],
+  [
+   "So where did the deaths come from?",
+   "Historians have looked in the city's records, and found none.",
+   "They turn up in chronicles written long afterwards."
+  ],
+  [
+   "Even the first dancer's famous name is in doubt.",
+   "Frau Troffea.",
+   "It comes from a doctor, who arrived eight years later.",
+   "The city's museum says he invented it."
+  ],
+  [
+   "So why did they dance?",
+   "Some blamed poisoned bread.",
+   "Many historians now think it was fear.",
+   "People believed that Saint Vitus could curse you to dance."
+  ],
+  [
+   "Nobody knows for certain.",
+   "The dancing was real.",
+   "The deaths came later, in the telling."
+  ]
+ ]
+}
