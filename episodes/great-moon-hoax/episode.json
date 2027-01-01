@@ -1,0 +1,183 @@
+{
+ "slug": "great-moon-hoax",
+ "theme": "moss",
+ "voice": 26,
+ "speed": 1.07,
+ "sea": 0,
+ "title": "The Newspaper That Found Bat-Men on the Moon (New York, 1835)",
+ "description": "In August 1835 the New York Sun told its readers that an astronomer had seen winged men on the moon. The astronomer was real. The discoveries, the doctor who reported them and the journal supplement they came from were not.\n\nSources:\nLinda Hall Library: https://www.lindahall.org/about/news/scientist-of-the-day/richard-adams-locke\nClements Library, University of Michigan: https://clements.umich.edu/publication/the-heavens/life-on-the-moon/\nLibrary of Congress: https://blogs.loc.gov/folklife/2014/08/the-great-moon-hoax/\nSmithsonian Libraries: https://blog.library.si.edu/2013/08/great_moon_hoax_1835\nJSTOR Daily: https://daily.jstor.org/how-the-sun-conned-the-world-with-the-moon-hoax\nMuseum of Hoaxes: https://hoaxes.org/archive/permalink/the_great_moon_hoax\nHistory.com: https://www.history.com/this-day-in-history/august-25/the-great-moon-hoax\n\nAccounts differ on whether the paper ever admitted it. The Linda Hall Library and the Library of Congress say it did not; History.com says it did, in September 1835.\n\nNarrated with a computer-generated voice. Illustrations are drawn, not photographs.\n\n#history #moon #hoax",
+ "say": {
+  "herschel": "h ˈ ɜ ː ʃ ᵊ l",
+  "lived": "l ˈ ɪ v d",
+  "locke": "l ˈ ɒ k"
+ },
+ "hot": [
+  "wings",
+  "moon",
+  "believed",
+  "telescope",
+  "bison",
+  "blue",
+  "horn",
+  "beavers",
+  "fire",
+  "bat-men",
+  "temple",
+  "again",
+  "sunlight",
+  "real",
+  "nothing",
+  "invented",
+  "shut",
+  "admitted",
+  "mock",
+  "never",
+  "ridiculous",
+  "hoax"
+ ],
+ "cues": [
+  [
+   0,
+   0,
+   "swell"
+  ],
+  [
+   0,
+   1,
+   "boom"
+  ],
+  [
+   1,
+   0,
+   "thud"
+  ],
+  [
+   1,
+   1,
+   "bell"
+  ],
+  [
+   2,
+   1,
+   "thud"
+  ],
+  [
+   3,
+   1,
+   "hiss"
+  ],
+  [
+   4,
+   0,
+   "swell"
+  ],
+  [
+   4,
+   1,
+   "boom"
+  ],
+  [
+   4,
+   2,
+   "bell"
+  ],
+  [
+   5,
+   1,
+   "hiss",
+   1.6
+  ],
+  [
+   6,
+   1,
+   "bell"
+  ],
+  [
+   6,
+   2,
+   "thud"
+  ],
+  [
+   7,
+   0,
+   "thud",
+   1.5
+  ],
+  [
+   7,
+   1,
+   "knock",
+   1.2
+  ],
+  [
+   8,
+   1,
+   "boom"
+  ],
+  [
+   8,
+   3,
+   "thud"
+  ],
+  [
+   9,
+   1,
+   "swell"
+  ]
+ ],
+ "scenes": [
+  [
+   "In eighteen thirty-five, a New York newspaper reported men with wings, living on the moon.",
+   "A great many people believed it."
+  ],
+  [
+   "The story ran in The Sun, that August.",
+   "It described a giant new telescope, in South Africa, that could see the moon close up."
+  ],
+  [
+   "First it found herds of animals, like bison.",
+   "Then blue goats, with a single horn."
+  ],
+  [
+   "Then beavers, walking upright, with their young in their arms.",
+   "They lived in huts, and they had fire."
+  ],
+  [
+   "And then, the bat-men.",
+   "Four feet tall, with copper hair, and thin wings.",
+   "There was even a temple, built of blue stone."
+  ],
+  [
+   "So why not look again?",
+   "Sunlight through the great lens had set fire to the observatory."
+  ],
+  [
+   "The astronomer in the story was real. Sir John Herschel.",
+   "He really was in South Africa, with a telescope.",
+   "But he had seen nothing of the kind."
+  ],
+  [
+   "The doctor who told the tale was invented.",
+   "And the science journal it came from had shut, two years before."
+  ],
+  [
+   "The author was a reporter at the paper, Richard Adams Locke.",
+   "Five years later, he admitted it.",
+   "He had meant to mock people who saw life on every world.",
+   "Historians say the paper itself never owned up."
+  ],
+  [
+   "And poor Herschel?",
+   "In eighteen thirty-seven, he was still being pestered, he wrote, with that ridiculous hoax about the moon."
+  ]
+ ],
+ "sources": [
+  "https://www.lindahall.org/about/news/scientist-of-the-day/richard-adams-locke",
+  "https://clements.umich.edu/publication/the-heavens/life-on-the-moon/",
+  "https://blogs.loc.gov/folklife/2014/08/the-great-moon-hoax/",
+  "https://blog.library.si.edu/2013/08/great_moon_hoax_1835",
+  "https://daily.jstor.org/how-the-sun-conned-the-world-with-the-moon-hoax",
+  "https://hoaxes.org/archive/permalink/the_great_moon_hoax",
+  "https://www.history.com/this-day-in-history/august-25/the-great-moon-hoax"
+ ]
+}
