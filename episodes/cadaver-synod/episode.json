@@ -1,0 +1,178 @@
+{
+ "slug": "cadaver-synod",
+ "theme": "violet",
+ "voice": 26,
+ "speed": 1.05,
+ "sea": 0,
+ "title": "The Dead Pope Who Was Put on Trial (Rome, 897)",
+ "description": "In 897 the body of Pope Formosus was taken from its tomb, dressed in papal robes and put on trial. Historians call it the Cadaver Synod. The trial is recorded; the statues that were said to greet his coffin are a legend.\n\nSources:\nNational Geographic History: https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial\nDonald E. Wilkes Jr., University of Georgia School of Law: https://digitalcommons.law.uga.edu/fac_pm/42\nJSTOR Daily: https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/\nMedievalists.net: https://www.medievalists.net/2025/05/cadaver-synod\nLiudprand of Cremona, translated by F. A. Wright: https://ia801500.us.archive.org/31/items/in.ernet.dli.2015.168391/2015.168391.The-Works-Of-Liudprand-Of-Cremona_text.pdf\nPhilip Schaff, History of the Christian Church: https://ccel.org/ccel/schaff/hcc4/hcc4.i.iv.xv.html\n\nAccounts differ on how long he had been dead (seven to nine months) and on whether a monk or fishermen found him in the Tiber.\n\nNarrated with a computer-generated voice. Illustrations are drawn, not photographs.\n\n#history #rome #medieval",
+ "say": {
+  "formosus": "f ɔ ː m ˈ Q s ə s",
+  "liudprand": "l ˈ u ː d p ɹ a n d",
+  "banned": "b ˈ a n d",
+  "asked": "ˈ ɑ ː s k t",
+  "decisions": "d ɪ s ˈ ɪ ʒ ᵊ n z",
+  "peter's": "p ˈ i ː t ə z",
+  "questions": "k w ˈ ɛ s ʧ ᵊ n z"
+ },
+ "hot": [
+  "pope",
+  "dead",
+  "throne",
+  "robes",
+  "deacon",
+  "guilty",
+  "river",
+  "tiber",
+  "prison",
+  "strangled",
+  "statues",
+  "wrong",
+  "banned",
+  "real",
+  "legend"
+ ],
+ "cues": [
+  [
+   0,
+   0,
+   "swell"
+  ],
+  [
+   0,
+   1,
+   "boom"
+  ],
+  [
+   1,
+   0,
+   "thud"
+  ],
+  [
+   1,
+   1,
+   "knock"
+  ],
+  [
+   2,
+   0,
+   "bell"
+  ],
+  [
+   2,
+   1,
+   "thud"
+  ],
+  [
+   3,
+   1,
+   "knock"
+  ],
+  [
+   4,
+   1,
+   "thud"
+  ],
+  [
+   4,
+   2,
+   "knock"
+  ],
+  [
+   5,
+   0,
+   "boom"
+  ],
+  [
+   5,
+   2,
+   "hiss",
+   0.9
+  ],
+  [
+   6,
+   1,
+   "thud"
+  ],
+  [
+   6,
+   2,
+   "boom"
+  ],
+  [
+   7,
+   1,
+   "bell"
+  ],
+  [
+   8,
+   1,
+   "swell"
+  ],
+  [
+   8,
+   3,
+   "thud"
+  ],
+  [
+   9,
+   0,
+   "boom"
+  ]
+ ],
+ "scenes": [
+  [
+   "In eight ninety-seven, a pope was put on trial in Rome.",
+   "He had been dead for months."
+  ],
+  [
+   "His name was Formosus.",
+   "On the orders of Pope Stephen the Sixth, his body was taken out of its tomb."
+  ],
+  [
+   "They dressed it in his robes.",
+   "And they sat it up on a throne."
+  ],
+  [
+   "A dead man can't answer questions.",
+   "So a deacon was told to speak for him."
+  ],
+  [
+   "The charge was ambition.",
+   "He had been bishop of Porto, a town nearby.",
+   "So why, they asked the body, had he claimed Rome as well?"
+  ],
+  [
+   "The verdict was guilty.",
+   "His decisions as pope were cancelled.",
+   "And his body was thrown into the river Tiber."
+  ],
+  [
+   "It did not end well for Stephen.",
+   "Within months he was in prison.",
+   "And there, he was strangled."
+  ],
+  [
+   "Formosus was pulled from the river, and laid to rest in Saint Peter's.",
+   "A later pope banned putting the dead on trial."
+  ],
+  [
+   "You may hear that statues of the saints came to life, and greeted his coffin.",
+   "That comes from Liudprand, a bishop writing decades later.",
+   "He had heard it told in Rome.",
+   "He also blamed the wrong pope."
+  ],
+  [
+   "The statues are a legend.",
+   "The trial was real."
+  ]
+ ],
+ "sources": [
+  "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial",
+  "https://digitalcommons.law.uga.edu/fac_pm/42",
+  "https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/",
+  "https://www.medievalists.net/2025/05/cadaver-synod",
+  "https://ia801500.us.archive.org/31/items/in.ernet.dli.2015.168391/2015.168391.The-Works-Of-Liudprand-Of-Cremona_text.pdf",
+  "https://ccel.org/ccel/schaff/hcc4/hcc4.i.iv.xv.html"
+ ]
+}
